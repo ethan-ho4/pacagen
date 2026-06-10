@@ -1,0 +1,11 @@
+cellpose
+torch
+torchvision
+opencv-python
+numpy<2
+pandas
+openpyxl
+scipy
+matplotlib
+seaborn
+Pillow
